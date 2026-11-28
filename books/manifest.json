@@ -1,7 +1,709 @@
 {
   "version": 1,
-  "count": 1,
+  "count": 44,
   "books": [
+    {
+      "slug": "Alexandre-Dumas-The-Three-Musketeers",
+      "title": "The Three Musketeers",
+      "author": "Alexandre Dumas",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Alexandre-Dumas-The-Three-Musketeers.txt",
+          "bytes": 1348340,
+          "sha256": "81b02cfa40dd6e8c6382466be1f728ecc29ed15939281f001d99aa3f979e02fa"
+        }
+      }
+    },
+    {
+      "slug": "Alexandre-Dumas-Twenty-Years-After",
+      "title": "Twenty Years After",
+      "author": "Alexandre Dumas",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Alexandre-Dumas-Twenty-Years-After.txt",
+          "bytes": 1422350,
+          "sha256": "db4d47caa09fecf5befbdb098c4eb37c5cc151e94d536f93563ff5768e9d5da9"
+        }
+      }
+    },
+    {
+      "slug": "Arthur-Conan-Doyle-A-Study-in-Scarlet",
+      "title": "A Study in Scarlet",
+      "author": "Arthur Conan Doyle",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Arthur-Conan-Doyle-A-Study-in-Scarlet.txt",
+          "bytes": 267485,
+          "sha256": "5bff1205877115d74a7f16e82ea35150f932638a67718626d30b0410c2be074a"
+        },
+        "pdf": {
+          "path": "books/pdf/Arthur-Conan-Doyle-A-Study-in-Scarlet.pdf",
+          "bytes": 9808973,
+          "sha256": "6af8d4c34b74b421193025b03efc86c777bb77ccd948b4d618840f72680f8e0c"
+        }
+      }
+    },
+    {
+      "slug": "Arthur-Conan-Doyle-The-Adventures-of-Sherlock-Holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Arthur-Conan-Doyle-The-Adventures-of-Sherlock-Holmes.txt",
+          "bytes": 594941,
+          "sha256": "2a0ce5568625a304f54fbb6bfdeeadf527a1437254b5f0e06b5a9e233d4784a2"
+        },
+        "pdf": {
+          "path": "books/pdf/Arthur-Conan-Doyle-The-Adventures-of-Sherlock-Holmes.pdf",
+          "bytes": 18394178,
+          "sha256": "4b6acebf865e54a52f1de0fa4fcaea486b78de24f1d1c3956eef4aca2322be95"
+        }
+      }
+    },
+    {
+      "slug": "Arthur-Conan-Doyle-The-Hound-of-the-Baskervilles",
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Arthur-Conan-Doyle-The-Hound-of-the-Baskervilles.txt",
+          "bytes": 346361,
+          "sha256": "f128d1476b176d1273da92aa0394dc55ad605995a914c83c3464a52f226f3b46"
+        }
+      }
+    },
+    {
+      "slug": "Arthur-Conan-Doyle-The-Memoirs-of-Sherlock-Holmes",
+      "title": "The Memoirs of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Arthur-Conan-Doyle-The-Memoirs-of-Sherlock-Holmes.txt",
+          "bytes": 502866,
+          "sha256": "ce431578214ff174df0958b0277d9f3fc2c27bd06c6862d51777c2a04a3d752e"
+        }
+      }
+    },
+    {
+      "slug": "Arthur-Conan-Doyle-The-Return-of-Sherlock-Holmes",
+      "title": "The Return of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Arthur-Conan-Doyle-The-Return-of-Sherlock-Holmes.txt",
+          "bytes": 641748,
+          "sha256": "ae6a89aa626af682045e873a3a6d171c706f6fc5c0a0388d1027788aebe4ab5d"
+        },
+        "pdf": {
+          "path": "books/pdf/Arthur-Conan-Doyle-The-Return-of-Sherlock-Holmes.pdf",
+          "bytes": 17512398,
+          "sha256": "f0403f1fe86dc8ba2e83df016e60f5fb655b9abff3a45ba1235317f4953bab7a"
+        }
+      }
+    },
+    {
+      "slug": "Arthur-Conan-Doyle-The-Sign-of-the-Four",
+      "title": "The Sign of the Four",
+      "author": "Arthur Conan Doyle",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Arthur-Conan-Doyle-The-Sign-of-the-Four.txt",
+          "bytes": 257693,
+          "sha256": "940b404710fc5cc8b3e9b4d19f91c12d8b1657f960eda9dea65a049b3ca05220"
+        }
+      }
+    },
+    {
+      "slug": "Bram-Stoker-Dracula",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Bram-Stoker-Dracula.txt",
+          "bytes": 883158,
+          "sha256": "c802711470ddb2aaca81432fc101ed29c154e7c3d32df4172478695c33f68eae"
+        },
+        "pdf": {
+          "path": "books/pdf/Bram-Stoker-Dracula.pdf",
+          "bytes": 22904901,
+          "sha256": "9ebe38b2b41204258a63ddb0e6ab63378369a5f0241493c618ff24f58d076088"
+        }
+      }
+    },
+    {
+      "slug": "Charles-Darwin-On-the-Origin-of-Species",
+      "title": "On the Origin of Species",
+      "author": "Charles Darwin",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "pdf": {
+          "path": "books/pdf/Charles-Darwin-On-the-Origin-of-Species.pdf",
+          "bytes": 20307858,
+          "sha256": "0b33c1ecc64c0a77264b888fccfc5832ac4b261735fa86c3fbfa17ccea94e146"
+        }
+      }
+    },
+    {
+      "slug": "Charles-Dickens-A-Tale-of-Two-Cities",
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Charles-Dickens-A-Tale-of-Two-Cities.txt",
+          "bytes": 792985,
+          "sha256": "e4733dca6c496f6b21f38ef270bbdb88a2243a57690494f3ba84fb3fd8708a12"
+        },
+        "pdf": {
+          "path": "books/pdf/Charles-Dickens-A-Tale-of-Two-Cities.pdf",
+          "bytes": 27699124,
+          "sha256": "24d4c4567de4f8ec91c90df1b79d0297f900368387c1e18a366ac731003ca0f0"
+        }
+      }
+    },
+    {
+      "slug": "Charles-Dickens-Great-Expectations",
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Charles-Dickens-Great-Expectations.txt",
+          "bytes": 1033801,
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        }
+      }
+    },
+    {
+      "slug": "Edgar-Rice-Burroughs-A-Princess-of-Mars",
+      "title": "A Princess of Mars",
+      "author": "Edgar Rice Burroughs",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Edgar-Rice-Burroughs-A-Princess-of-Mars.txt",
+          "bytes": 399150,
+          "sha256": "01c12c7a6bf0fba45d33c79f77a2a481d52d0eb5674819ce0cf5e68645a56d8c"
+        }
+      }
+    },
+    {
+      "slug": "Edgar-Rice-Burroughs-The-Gods-of-Mars",
+      "title": "The Gods of Mars",
+      "author": "Edgar Rice Burroughs",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Edgar-Rice-Burroughs-The-Gods-of-Mars.txt",
+          "bytes": 481424,
+          "sha256": "e9815c75c696d70b499c454d685ad1d686a5017b8495c18f4c3e3d5eace71642"
+        }
+      }
+    },
+    {
+      "slug": "Edgar-Rice-Burroughs-Thuvia-Maid-of-Mars",
+      "title": "Thuvia, Maid of Mars",
+      "author": "Edgar Rice Burroughs",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Edgar-Rice-Burroughs-Thuvia-Maid-of-Mars.txt",
+          "bytes": 294313,
+          "sha256": "7e848e5a7ea843b3211cc51549fa56ae9830af9aeba0a56bd79364b16298f3ae"
+        }
+      }
+    },
+    {
+      "slug": "Fyodor-Dostoevsky-Crime-and-Punishment",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Fyodor-Dostoevsky-Crime-and-Punishment.txt",
+          "bytes": 1176893,
+          "sha256": "678b3d46a1f1dbef9d702744611362c8b3a8d5413b3b410605730b9ea5f75a95"
+        }
+      }
+    },
+    {
+      "slug": "Fyodor-Dostoevsky-The-Brothers-Karamazov",
+      "title": "The Brothers Karamazov",
+      "author": "Fyodor Dostoevsky",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Fyodor-Dostoevsky-The-Brothers-Karamazov.txt",
+          "bytes": 1995783,
+          "sha256": "6cf57d26086e479007cb9fb501d8324cbd785538fc267dd23f09f9b436317ca1"
+        },
+        "pdf": {
+          "path": "books/pdf/Fyodor-Dostoevsky-The-Brothers-Karamazov.pdf",
+          "bytes": 71561936,
+          "sha256": "3db598c8af79189f36e31d57399bff0d88595935fe63add1fc5aa460b630d3fa"
+        }
+      }
+    },
+    {
+      "slug": "H-G-Wells-The-Time-Machine",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/H-G-Wells-The-Time-Machine.txt",
+          "bytes": 201930,
+          "sha256": "e2a41e811f74fba738384f6fdd39d1f426901f5857009bf3977cfb128d348fe4"
+        }
+      }
+    },
+    {
+      "slug": "H-G-Wells-The-War-of-the-Worlds",
+      "title": "The War of the Worlds",
+      "author": "H. G. Wells",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/H-G-Wells-The-War-of-the-Worlds.txt",
+          "bytes": 365445,
+          "sha256": "734b8a1d51077e36767c46578517fd4826c024a1cbd05ebf1aca92aadbb7ad56"
+        }
+      }
+    },
+    {
+      "slug": "Jack-London-The-Call-of-the-Wild",
+      "title": "The Call of the Wild",
+      "author": "Jack London",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Jack-London-The-Call-of-the-Wild.txt",
+          "bytes": 198548,
+          "sha256": "58df9556f1f2a05e9e227f7f79ee9a763f84eaed70457937e803266d76f471be"
+        },
+        "pdf": {
+          "path": "books/pdf/Jack-London-The-Call-of-the-Wild.pdf",
+          "bytes": 10819236,
+          "sha256": "e2bc69e867b0df88cadf10bf6abc16275e58f675a7f073229860ae0f0bf9a3ce"
+        }
+      }
+    },
+    {
+      "slug": "Jack-London-White-Fang",
+      "title": "White Fang",
+      "author": "Jack London",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Jack-London-White-Fang.txt",
+          "bytes": 427340,
+          "sha256": "cb8f3e4cfb99e34ad9741ebae21e177bf5fe5edc1c1342dcc5dea2bcdf53f3cb"
+        },
+        "pdf": {
+          "path": "books/pdf/Jack-London-White-Fang.pdf",
+          "bytes": 20133734,
+          "sha256": "97cb0671ee970a62527352d7c6f631c783c194e9b744244fe1a5363ccc63cb5b"
+        }
+      }
+    },
+    {
+      "slug": "Jane-Austen-Pride-and-Prejudice",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Jane-Austen-Pride-and-Prejudice.txt",
+          "bytes": 717602,
+          "sha256": "441e778a4297bfc944dc254810e8ded3134cfb0e36d73eef6bb312b4ffd74d6a"
+        },
+        "pdf": {
+          "path": "books/pdf/Jane-Austen-Pride-and-Prejudice.pdf",
+          "bytes": 29610052,
+          "sha256": "9f77df8bdea45632535fade82378615c13fe6ef01563244220edf7c489eff86f"
+        }
+      }
+    },
+    {
+      "slug": "Jane-Austen-Sense-and-Sensibility",
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Jane-Austen-Sense-and-Sensibility.txt",
+          "bytes": 706143,
+          "sha256": "9109bd8aabe8f36d0814bd6f5afad1e278b1369d66c0d3846667f0659e119d27"
+        }
+      }
+    },
+    {
+      "slug": "L-Frank-Baum-Dorothy-and-the-Wizard-in-Oz",
+      "title": "Dorothy and the Wizard in Oz",
+      "author": "L. Frank Baum",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-Frank-Baum-Dorothy-and-the-Wizard-in-Oz.txt",
+          "bytes": 255582,
+          "sha256": "ff91e4557b01802320dde8535dd11e0d41652a44e8a542bacfba257f4b2b8be0"
+        },
+        "pdf": {
+          "path": "books/pdf/L-Frank-Baum-Dorothy-and-the-Wizard-in-Oz.pdf",
+          "bytes": 14707661,
+          "sha256": "141fbaa683341d78b57c6871f76d3d002c21e7083d2abbaa4208028c29676a88"
+        }
+      }
+    },
+    {
+      "slug": "L-Frank-Baum-Ozma-of-Oz",
+      "title": "Ozma of Oz",
+      "author": "L. Frank Baum",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-Frank-Baum-Ozma-of-Oz.txt",
+          "bytes": 240027,
+          "sha256": "8363483af3b4c13501df617a41321f3535b19372ce63aaa2f6be8bb49ac8bc12"
+        },
+        "pdf": {
+          "path": "books/pdf/L-Frank-Baum-Ozma-of-Oz.pdf",
+          "bytes": 13297284,
+          "sha256": "210e9c0988330cfd8325f91d8c4c748f9afb113a04bc112c96e8a8cc3fe6978f"
+        }
+      }
+    },
+    {
+      "slug": "L-Frank-Baum-The-Emerald-City-of-Oz",
+      "title": "The Emerald City of Oz",
+      "author": "L. Frank Baum",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-Frank-Baum-The-Emerald-City-of-Oz.txt",
+          "bytes": 324996,
+          "sha256": "a27996e8e0c6b23c4ce5d232bc426bf9f99a347ea22b1e2b22c1e559aec7b0e5"
+        },
+        "pdf": {
+          "path": "books/pdf/L-Frank-Baum-The-Emerald-City-of-Oz.pdf",
+          "bytes": 21183854,
+          "sha256": "ce31e46b0c773ad95852ee9a6cbd467c5ba5601bb26bd8a269be2624cadc87fe"
+        }
+      }
+    },
+    {
+      "slug": "L-Frank-Baum-The-Marvelous-Land-of-Oz",
+      "title": "The Marvelous Land of Oz",
+      "author": "L. Frank Baum",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-Frank-Baum-The-Marvelous-Land-of-Oz.txt",
+          "bytes": 269641,
+          "sha256": "ed840664386fb16386a7e3e3a69ff6e2a9099a1cbb714a6eed4401205c5deb46"
+        },
+        "pdf": {
+          "path": "books/pdf/L-Frank-Baum-The-Marvelous-Land-of-Oz.pdf",
+          "bytes": 20722160,
+          "sha256": "cc80a2720e571a181b037c627fa7753f50a82b4be64336910b254dae68422e43"
+        }
+      }
+    },
+    {
+      "slug": "L-Frank-Baum-The-Road-to-Oz",
+      "title": "The Road to Oz",
+      "author": "L. Frank Baum",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-Frank-Baum-The-Road-to-Oz.txt",
+          "bytes": 244516,
+          "sha256": "fbff2bc866dd6d44304c2e9e2540b2c698385de6f61fc48ab5ea07fbc4857541"
+        }
+      }
+    },
+    {
+      "slug": "L-Frank-Baum-The-Wonderful-Wizard-of-Oz",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-Frank-Baum-The-Wonderful-Wizard-of-Oz.txt",
+          "bytes": 232789,
+          "sha256": "18274f31ae11aea07ea9b4f707998636c6f75d784c60d7e8fea0b4d5c2d77af6"
+        },
+        "pdf": {
+          "path": "books/pdf/L-Frank-Baum-The-Wonderful-Wizard-of-Oz.pdf",
+          "bytes": 17423589,
+          "sha256": "6b9306ac46858f56269ddd8926f0ead91ffa4012eb8dd05f67009b0609e0ba20"
+        }
+      }
+    },
+    {
+      "slug": "L-M-Montgomery-Anne-of-Avonlea",
+      "title": "Anne of Avonlea",
+      "author": "L. M. Montgomery",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-M-Montgomery-Anne-of-Avonlea.txt",
+          "bytes": 517582,
+          "sha256": "e75c8e17aae1e7246de842b973625b5e10e91188fa45778ef58c4a2664b9ff05"
+        }
+      }
+    },
+    {
+      "slug": "L-M-Montgomery-Anne-of-Green-Gables",
+      "title": "Anne of Green Gables",
+      "author": "L. M. Montgomery",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-M-Montgomery-Anne-of-Green-Gables.txt",
+          "bytes": 591782,
+          "sha256": "de84735904a9023e2a2447dec5e30e9ea4e5d92d6e23f38c6e07f3df9ce0191a"
+        },
+        "pdf": {
+          "path": "books/pdf/L-M-Montgomery-Anne-of-Green-Gables.pdf",
+          "bytes": 12722905,
+          "sha256": "7ec23fa1ed61b25c9793ccaa72cdf2be433589cfaf286e4fa1008aa879889c34"
+        }
+      }
+    },
+    {
+      "slug": "L-M-Montgomery-Anne-of-the-Island",
+      "title": "Anne of the Island",
+      "author": "L. M. Montgomery",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-M-Montgomery-Anne-of-the-Island.txt",
+          "bytes": 455459,
+          "sha256": "3f6148cc9024b8957a595b6c7145368ae01757d0f1fa13ac5ef72fbe3cbe32e7"
+        }
+      }
+    },
+    {
+      "slug": "L-M-Montgomery-Annes-House-of-Dreams",
+      "title": "Anne's House of Dreams",
+      "author": "L. M. Montgomery",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/L-M-Montgomery-Annes-House-of-Dreams.txt",
+          "bytes": 467914,
+          "sha256": "10b7d4c9c0144afd92721c06f41b8d4270b292a0cf1b8bc98f9d2fdad099e5d5"
+        }
+      }
+    },
+    {
+      "slug": "Marcus-Aurelius-Meditations",
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Marcus-Aurelius-Meditations.txt",
+          "bytes": 425173,
+          "sha256": "fdc0199742a940fda19303c5aec9285cf0d1d52c2ac4cc1345623239daaf2f70"
+        },
+        "pdf": {
+          "path": "books/pdf/Marcus-Aurelius-Meditations.pdf",
+          "bytes": 11516081,
+          "sha256": "2ef7f58ecc46e255853025d234ce330bcc7d2cc74565ff62999a3b5df16e233d"
+        }
+      }
+    },
+    {
+      "slug": "Mary-Shelley-Frankenstein",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Mary-Shelley-Frankenstein.txt",
+          "bytes": 448717,
+          "sha256": "63905aed2ed77e597845305ff6730cb4d01851d5f321ce1904d4691685f70514"
+        }
+      }
+    },
+    {
+      "slug": "Niccolo-Machiavelli-The-Prince",
+      "title": "The Prince",
+      "author": "Niccol\u00f2 Machiavelli",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Niccolo-Machiavelli-The-Prince.txt",
+          "bytes": 305881,
+          "sha256": "77e227946c6cf3e040a6eb0d87714a8355da450498ebe5454dc02861a2bcd5fe"
+        }
+      }
+    },
+    {
+      "slug": "Robert-Louis-Stevenson-Dr-Jekyll-and-Mr-Hyde",
+      "title": "Strange Case of Dr Jekyll and Mr Hyde",
+      "author": "Robert Louis Stevenson",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Robert-Louis-Stevenson-Dr-Jekyll-and-Mr-Hyde.txt",
+          "bytes": 160913,
+          "sha256": "13f5c813f305967a5bc1acecb52f76b9731df76f2c0796247c8aada68e85d3d7"
+        }
+      }
+    },
+    {
+      "slug": "Robert-Louis-Stevenson-Treasure-Island",
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Robert-Louis-Stevenson-Treasure-Island.txt",
+          "bytes": 391591,
+          "sha256": "6c37a18a886b4c12eaf4e5ff301813186616c7ee899c268db94eddd433027da7"
+        },
+        "pdf": {
+          "path": "books/pdf/Robert-Louis-Stevenson-Treasure-Island.pdf",
+          "bytes": 15258458,
+          "sha256": "95ce8e2d145fb534ec013fd82159164aadb372af286e3222e2f4905b84699b92"
+        }
+      }
+    },
+    {
+      "slug": "Rudyard-Kipling-Just-So-Stories",
+      "title": "Just So Stories",
+      "author": "Rudyard Kipling",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Rudyard-Kipling-Just-So-Stories.txt",
+          "bytes": 181397,
+          "sha256": "51db0c5f18859b2dfe5af2d340de6fbc9736e35ed41ef7b200c2725eb03cf555"
+        },
+        "pdf": {
+          "path": "books/pdf/Rudyard-Kipling-Just-So-Stories.pdf",
+          "bytes": 11181037,
+          "sha256": "b598486d738c3ec1ee2e5d05ad8285e8c2316d78abd740f3be3d9dcb6ba5dc65"
+        }
+      }
+    },
+    {
+      "slug": "Rudyard-Kipling-Kim",
+      "title": "Kim",
+      "author": "Rudyard Kipling",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Rudyard-Kipling-Kim.txt",
+          "bytes": 615567,
+          "sha256": "85a20ed2f9b6dc6161a2c0757f0bf34a9728f7e7e2962e890837089d16c26617"
+        }
+      }
+    },
+    {
+      "slug": "Rudyard-Kipling-The-Jungle-Book",
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Rudyard-Kipling-The-Jungle-Book.txt",
+          "bytes": 298806,
+          "sha256": "e78970f1aa6734f575b0721616424b7253060df1d81f82c513f34ae07cca0282"
+        },
+        "pdf": {
+          "path": "books/pdf/Rudyard-Kipling-The-Jungle-Book.pdf",
+          "bytes": 17777948,
+          "sha256": "60f41ccdc1eff9d7d553f8a0e5c2464a48d59ff9281b5f92975e72761d492b8e"
+        }
+      }
+    },
+    {
+      "slug": "Rudyard-Kipling-The-Second-Jungle-Book",
+      "title": "The Second Jungle Book",
+      "author": "Rudyard Kipling",
+      "jurisdiction": "US+NP",
+      "source": "archive.org",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Rudyard-Kipling-The-Second-Jungle-Book.txt",
+          "bytes": 374077,
+          "sha256": "9da4c9bcf9f1ee695d8b4612ce82126d2e8498c40c65feab58ccc6dcfc26a6f6"
+        },
+        "pdf": {
+          "path": "books/pdf/Rudyard-Kipling-The-Second-Jungle-Book.pdf",
+          "bytes": 13139112,
+          "sha256": "63216f9b4d2525ce5ef2aa57c53710ac68a5fb3c7b7860fe6c84f10dbc5bc5ec"
+        }
+      }
+    },
+    {
+      "slug": "Sun-Tzu-The-Art-of-War",
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "jurisdiction": "US+NP",
+      "source": "gitenberg",
+      "formats": {
+        "txt": {
+          "path": "books/txt/Sun-Tzu-The-Art-of-War.txt",
+          "bytes": 343688,
+          "sha256": "7d97b653a5e458d3023c8da65efc0805eeff62c20937a55b92d6dc6bff705b4e"
+        }
+      }
+    },
     {
       "slug": "Sun-Tzu--The-Art-of-War",
       "title": "The Art Of War",
