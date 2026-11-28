@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "count": 1,
+  "books": [
+    {
+      "slug": "Sun-Tzu--The-Art-of-War",
+      "title": "The Art Of War",
+      "author": "Sun Tzu",
+      "jurisdiction": "US+NP",
+      "source": "local",
+      "formats": {
+        "pdf": {
+          "path": "books/pdf/Sun-Tzu--The-Art-of-War.pdf",
+          "bytes": 21645288,
+          "sha256": "0fa4fd1b0beee87521037d423f69381c75ae84a609b20b9c40e2076898ea1e3e"
+        }
+      }
+    }
+  ]
+}
