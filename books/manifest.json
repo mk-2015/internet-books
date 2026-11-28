@@ -39,8 +39,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Arthur-Conan-Doyle-A-Study-in-Scarlet.txt",
-          "bytes": 267485,
-          "sha256": "5bff1205877115d74a7f16e82ea35150f932638a67718626d30b0410c2be074a"
+          "bytes": 243043,
+          "sha256": "ebb72f94798c73945f55887bc353de5dfd2b8e3b1eecbad72695a1d537902d80"
         },
         "pdf": {
           "path": "books/pdf/Arthur-Conan-Doyle-A-Study-in-Scarlet.pdf",
@@ -58,8 +58,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Arthur-Conan-Doyle-The-Adventures-of-Sherlock-Holmes.txt",
-          "bytes": 594941,
-          "sha256": "2a0ce5568625a304f54fbb6bfdeeadf527a1437254b5f0e06b5a9e233d4784a2"
+          "bytes": 562515,
+          "sha256": "f582573abbf245995f0b31c88bf35c91463c21864dfe22804ec9e1c20cc15dc4"
         },
         "pdf": {
           "path": "books/pdf/Arthur-Conan-Doyle-The-Adventures-of-Sherlock-Holmes.pdf",
@@ -77,8 +77,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Arthur-Conan-Doyle-The-Hound-of-the-Baskervilles.txt",
-          "bytes": 346361,
-          "sha256": "f128d1476b176d1273da92aa0394dc55ad605995a914c83c3464a52f226f3b46"
+          "bytes": 319851,
+          "sha256": "f772ff994e9dfc813c90684dc46406baa45cef92f24f13408d6393e1589b28e0"
         }
       }
     },
@@ -91,8 +91,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Arthur-Conan-Doyle-The-Memoirs-of-Sherlock-Holmes.txt",
-          "bytes": 502866,
-          "sha256": "ce431578214ff174df0958b0277d9f3fc2c27bd06c6862d51777c2a04a3d752e"
+          "bytes": 473334,
+          "sha256": "f070cced1053d518b833b1eaa7ec2afdba23a816a27f93ad274249dc149704db"
         }
       }
     },
@@ -105,8 +105,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Arthur-Conan-Doyle-The-Return-of-Sherlock-Holmes.txt",
-          "bytes": 641748,
-          "sha256": "ae6a89aa626af682045e873a3a6d171c706f6fc5c0a0388d1027788aebe4ab5d"
+          "bytes": 609330,
+          "sha256": "5abafe426dc45bcf5113a21eb194e8ae88b5d469a8cd6d6acc5e9f08c8225791"
         },
         "pdf": {
           "path": "books/pdf/Arthur-Conan-Doyle-The-Return-of-Sherlock-Holmes.pdf",
@@ -124,8 +124,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Arthur-Conan-Doyle-The-Sign-of-the-Four.txt",
-          "bytes": 257693,
-          "sha256": "940b404710fc5cc8b3e9b4d19f91c12d8b1657f960eda9dea65a049b3ca05220"
+          "bytes": 233442,
+          "sha256": "6e0fdde280ce5eb1711729be3a6adaaafe7fd40583189c998fb4f8e776308ebb"
         }
       }
     },
@@ -138,8 +138,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Bram-Stoker-Dracula.txt",
-          "bytes": 883158,
-          "sha256": "c802711470ddb2aaca81432fc101ed29c154e7c3d32df4172478695c33f68eae"
+          "bytes": 847840,
+          "sha256": "7282ec5e6dd19bc4b1c19bd30522c4f664c0512c774eff48e942ad95ffb55230"
         },
         "pdf": {
           "path": "books/pdf/Bram-Stoker-Dracula.pdf",
@@ -171,8 +171,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Charles-Dickens-A-Tale-of-Two-Cities.txt",
-          "bytes": 792985,
-          "sha256": "e4733dca6c496f6b21f38ef270bbdb88a2243a57690494f3ba84fb3fd8708a12"
+          "bytes": 757342,
+          "sha256": "9df316056d6603a6824e196c0404e51bdef679251dd73b7e1fa4f81a13c20a07"
         },
         "pdf": {
           "path": "books/pdf/Charles-Dickens-A-Tale-of-Two-Cities.pdf",
@@ -190,8 +190,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Charles-Dickens-Great-Expectations.txt",
-          "bytes": 1033801,
-          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+          "bytes": 994085,
+          "sha256": "9806a9e91bbb5a2a01c5a06cf0cd9d09e7f36a9f647b071d7d4748bb18c45390"
         }
       }
     },
@@ -204,8 +204,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Edgar-Rice-Burroughs-A-Princess-of-Mars.txt",
-          "bytes": 399150,
-          "sha256": "01c12c7a6bf0fba45d33c79f77a2a481d52d0eb5674819ce0cf5e68645a56d8c"
+          "bytes": 372261,
+          "sha256": "6110bcda796121a5c6f86d4e5604ab11724687086f45e0d7d64b075357455c6e"
         }
       }
     },
@@ -218,8 +218,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Edgar-Rice-Burroughs-The-Gods-of-Mars.txt",
-          "bytes": 481424,
-          "sha256": "e9815c75c696d70b499c454d685ad1d686a5017b8495c18f4c3e3d5eace71642"
+          "bytes": 452477,
+          "sha256": "1a03660109c25de4e69ba6c2299fd60e7e010d924c3402b306b0b991b31893e5"
         }
       }
     },
@@ -232,8 +232,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Edgar-Rice-Burroughs-Thuvia-Maid-of-Mars.txt",
-          "bytes": 294313,
-          "sha256": "7e848e5a7ea843b3211cc51549fa56ae9830af9aeba0a56bd79364b16298f3ae"
+          "bytes": 268284,
+          "sha256": "5a53890e12306234226601648c9c4e240abd48d4240a6d125a9c4e8bd6d7b539"
         }
       }
     },
@@ -246,8 +246,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Fyodor-Dostoevsky-Crime-and-Punishment.txt",
-          "bytes": 1176893,
-          "sha256": "678b3d46a1f1dbef9d702744611362c8b3a8d5413b3b410605730b9ea5f75a95"
+          "bytes": 1135136,
+          "sha256": "01e53aaa08da4c80bc0ac772c2e718745330fe34a88d227e533c2c29825079b0"
         }
       }
     },
@@ -260,8 +260,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Fyodor-Dostoevsky-The-Brothers-Karamazov.txt",
-          "bytes": 1995783,
-          "sha256": "6cf57d26086e479007cb9fb501d8324cbd785538fc267dd23f09f9b436317ca1"
+          "bytes": 1938157,
+          "sha256": "f7603674169d0c3e393375ba1e04e7bf00f9823c6548c190bd79be29e7689cf2"
         },
         "pdf": {
           "path": "books/pdf/Fyodor-Dostoevsky-The-Brothers-Karamazov.pdf",
@@ -279,8 +279,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/H-G-Wells-The-Time-Machine.txt",
-          "bytes": 201930,
-          "sha256": "e2a41e811f74fba738384f6fdd39d1f426901f5857009bf3977cfb128d348fe4"
+          "bytes": 179063,
+          "sha256": "3267166de7c9e3eb92692c49cb43a8618567b9c8c06eba060e76a8cb9f49d214"
         }
       }
     },
@@ -293,8 +293,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/H-G-Wells-The-War-of-the-Worlds.txt",
-          "bytes": 365445,
-          "sha256": "734b8a1d51077e36767c46578517fd4826c024a1cbd05ebf1aca92aadbb7ad56"
+          "bytes": 339327,
+          "sha256": "7f9f80eea9f736adbe2e04a27511dd1352c08365b9198e34f20623bf161dbdbe"
         }
       }
     },
@@ -307,8 +307,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Jack-London-The-Call-of-the-Wild.txt",
-          "bytes": 198548,
-          "sha256": "58df9556f1f2a05e9e227f7f79ee9a763f84eaed70457937e803266d76f471be"
+          "bytes": 175839,
+          "sha256": "60c920574d4a4bb1c3540e2b268958afa9e8a13076b4a62685baef491b520f96"
         },
         "pdf": {
           "path": "books/pdf/Jack-London-The-Call-of-the-Wild.pdf",
@@ -326,8 +326,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Jack-London-White-Fang.txt",
-          "bytes": 427340,
-          "sha256": "cb8f3e4cfb99e34ad9741ebae21e177bf5fe5edc1c1342dcc5dea2bcdf53f3cb"
+          "bytes": 400432,
+          "sha256": "0611f31d5ad04315c1b73ecd99e27557bbba9ca51402da5e6788df7d096c4b66"
         },
         "pdf": {
           "path": "books/pdf/Jack-London-White-Fang.pdf",
@@ -345,8 +345,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Jane-Austen-Pride-and-Prejudice.txt",
-          "bytes": 717602,
-          "sha256": "441e778a4297bfc944dc254810e8ded3134cfb0e36d73eef6bb312b4ffd74d6a"
+          "bytes": 684885,
+          "sha256": "8c1c041f70a562d4daa6510e239cbb00f49165fe0b808575dd0935c2d2e906cb"
         },
         "pdf": {
           "path": "books/pdf/Jane-Austen-Pride-and-Prejudice.pdf",
@@ -364,8 +364,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Jane-Austen-Sense-and-Sensibility.txt",
-          "bytes": 706143,
-          "sha256": "9109bd8aabe8f36d0814bd6f5afad1e278b1369d66c0d3846667f0659e119d27"
+          "bytes": 673880,
+          "sha256": "be0a01759212549f7da72084d4a2d60b5d96f03732a2d18a7de3087ea60420f6"
         }
       }
     },
@@ -378,8 +378,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-Frank-Baum-Dorothy-and-the-Wizard-in-Oz.txt",
-          "bytes": 255582,
-          "sha256": "ff91e4557b01802320dde8535dd11e0d41652a44e8a542bacfba257f4b2b8be0"
+          "bytes": 230587,
+          "sha256": "f51a1c7b656bbe8d7223fbdf9e5007c994af18e0a185afa2335b42b9e4eddc6a"
         },
         "pdf": {
           "path": "books/pdf/L-Frank-Baum-Dorothy-and-the-Wizard-in-Oz.pdf",
@@ -397,8 +397,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-Frank-Baum-Ozma-of-Oz.txt",
-          "bytes": 240027,
-          "sha256": "8363483af3b4c13501df617a41321f3535b19372ce63aaa2f6be8bb49ac8bc12"
+          "bytes": 215340,
+          "sha256": "409d095fec824c6dd2e505a0a9c98ee0e984322fc6b4b4456e1b92650c51ba70"
         },
         "pdf": {
           "path": "books/pdf/L-Frank-Baum-Ozma-of-Oz.pdf",
@@ -416,8 +416,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-Frank-Baum-The-Emerald-City-of-Oz.txt",
-          "bytes": 324996,
-          "sha256": "a27996e8e0c6b23c4ce5d232bc426bf9f99a347ea22b1e2b22c1e559aec7b0e5"
+          "bytes": 298367,
+          "sha256": "94a1396edaafc0daef87d163b1ab4a14539120bce542603eb02b833fc633d1c7"
         },
         "pdf": {
           "path": "books/pdf/L-Frank-Baum-The-Emerald-City-of-Oz.pdf",
@@ -435,8 +435,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-Frank-Baum-The-Marvelous-Land-of-Oz.txt",
-          "bytes": 269641,
-          "sha256": "ed840664386fb16386a7e3e3a69ff6e2a9099a1cbb714a6eed4401205c5deb46"
+          "bytes": 243294,
+          "sha256": "aed08a59964276cac38dde0af2fc2ebb08153de61d1ca323319341efdba1fe13"
         },
         "pdf": {
           "path": "books/pdf/L-Frank-Baum-The-Marvelous-Land-of-Oz.pdf",
@@ -454,8 +454,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-Frank-Baum-The-Road-to-Oz.txt",
-          "bytes": 244516,
-          "sha256": "fbff2bc866dd6d44304c2e9e2540b2c698385de6f61fc48ab5ea07fbc4857541"
+          "bytes": 219693,
+          "sha256": "02155a79a162b25ab1c0530a1546bda258dc968ce62872a590e00d95485df738"
         }
       }
     },
@@ -468,8 +468,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-Frank-Baum-The-Wonderful-Wizard-of-Oz.txt",
-          "bytes": 232789,
-          "sha256": "18274f31ae11aea07ea9b4f707998636c6f75d784c60d7e8fea0b4d5c2d77af6"
+          "bytes": 208427,
+          "sha256": "f9122bae2b612dfdcb4efa9eadd1601c6a062dc24ca64fdc305feb3e75ef2201"
         },
         "pdf": {
           "path": "books/pdf/L-Frank-Baum-The-Wonderful-Wizard-of-Oz.pdf",
@@ -487,8 +487,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-M-Montgomery-Anne-of-Avonlea.txt",
-          "bytes": 517582,
-          "sha256": "e75c8e17aae1e7246de842b973625b5e10e91188fa45778ef58c4a2664b9ff05"
+          "bytes": 488279,
+          "sha256": "f0a8aaa4d9c9f460ee2cedb58ea1b5af8f313a2d6398234e62105b2eb5676364"
         }
       }
     },
@@ -501,8 +501,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-M-Montgomery-Anne-of-Green-Gables.txt",
-          "bytes": 591782,
-          "sha256": "de84735904a9023e2a2447dec5e30e9ea4e5d92d6e23f38c6e07f3df9ce0191a"
+          "bytes": 560983,
+          "sha256": "710807fa29d1a8373b1006acf0783c0fe3d591ecb1484b61f56778ac25883b78"
         },
         "pdf": {
           "path": "books/pdf/L-M-Montgomery-Anne-of-Green-Gables.pdf",
@@ -520,8 +520,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-M-Montgomery-Anne-of-the-Island.txt",
-          "bytes": 455459,
-          "sha256": "3f6148cc9024b8957a595b6c7145368ae01757d0f1fa13ac5ef72fbe3cbe32e7"
+          "bytes": 426849,
+          "sha256": "5e0ca35d3d9f87c683a70f00d8fd19d7b9997269f5f72af39e9a9ba54c225bd0"
         }
       }
     },
@@ -534,8 +534,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/L-M-Montgomery-Annes-House-of-Dreams.txt",
-          "bytes": 467914,
-          "sha256": "10b7d4c9c0144afd92721c06f41b8d4270b292a0cf1b8bc98f9d2fdad099e5d5"
+          "bytes": 439294,
+          "sha256": "b7186dc9b8c98258c3ad641e9ce8b6ac113fb1c45c7478c6ebe021b5c31172ab"
         }
       }
     },
@@ -548,8 +548,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Marcus-Aurelius-Meditations.txt",
-          "bytes": 425173,
-          "sha256": "fdc0199742a940fda19303c5aec9285cf0d1d52c2ac4cc1345623239daaf2f70"
+          "bytes": 398737,
+          "sha256": "fed1138f05eaa82511a3356a31d5eb6b4e2d50fcb2d8cf61d0095b92c7e28c47"
         },
         "pdf": {
           "path": "books/pdf/Marcus-Aurelius-Meditations.pdf",
@@ -567,8 +567,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Mary-Shelley-Frankenstein.txt",
-          "bytes": 448717,
-          "sha256": "63905aed2ed77e597845305ff6730cb4d01851d5f321ce1904d4691685f70514"
+          "bytes": 421721,
+          "sha256": "e513eee244b4f94afe42da6061906a1c06d8f714a35c0ce8070c9e3e59dbc292"
         }
       }
     },
@@ -581,8 +581,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Niccolo-Machiavelli-The-Prince.txt",
-          "bytes": 305881,
-          "sha256": "77e227946c6cf3e040a6eb0d87714a8355da450498ebe5454dc02861a2bcd5fe"
+          "bytes": 281531,
+          "sha256": "e0174bd71c4916c26278db855e31492b138d1b3de7a67f4507ab2f0671ca7d35"
         }
       }
     },
@@ -595,8 +595,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Robert-Louis-Stevenson-Dr-Jekyll-and-Mr-Hyde.txt",
-          "bytes": 160913,
-          "sha256": "13f5c813f305967a5bc1acecb52f76b9731df76f2c0796247c8aada68e85d3d7"
+          "bytes": 138702,
+          "sha256": "f43beeb55e7ca883e36c4bad4842d83187abe6c1caf83ddfc57ddfeedb720c2e"
         }
       }
     },
@@ -609,8 +609,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Robert-Louis-Stevenson-Treasure-Island.txt",
-          "bytes": 391591,
-          "sha256": "6c37a18a886b4c12eaf4e5ff301813186616c7ee899c268db94eddd433027da7"
+          "bytes": 364420,
+          "sha256": "b5008b88083892f0168de0a0a11e9dc4545e61f9a2cc1ccdce5a859034999c01"
         },
         "pdf": {
           "path": "books/pdf/Robert-Louis-Stevenson-Treasure-Island.pdf",
@@ -628,8 +628,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Rudyard-Kipling-Just-So-Stories.txt",
-          "bytes": 181397,
-          "sha256": "51db0c5f18859b2dfe5af2d340de6fbc9736e35ed41ef7b200c2725eb03cf555"
+          "bytes": 158352,
+          "sha256": "53cd173543ca483bdf87906b27b9021282628be1c2f44ff0cb3aab612ceade49"
         },
         "pdf": {
           "path": "books/pdf/Rudyard-Kipling-Just-So-Stories.pdf",
@@ -647,8 +647,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Rudyard-Kipling-Kim.txt",
-          "bytes": 615567,
-          "sha256": "85a20ed2f9b6dc6161a2c0757f0bf34a9728f7e7e2962e890837089d16c26617"
+          "bytes": 583613,
+          "sha256": "f95f218c2bbdbfeaee3d8c7f57aeddc52756d68efff5917683827d4b7841b73f"
         }
       }
     },
@@ -661,8 +661,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Rudyard-Kipling-The-Jungle-Book.txt",
-          "bytes": 298806,
-          "sha256": "e78970f1aa6734f575b0721616424b7253060df1d81f82c513f34ae07cca0282"
+          "bytes": 273765,
+          "sha256": "ff8caedc4086ec7a81bbd8495e60de212a99c04dd29a8137c5e8b6b22817afdb"
         },
         "pdf": {
           "path": "books/pdf/Rudyard-Kipling-The-Jungle-Book.pdf",
@@ -680,8 +680,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Rudyard-Kipling-The-Second-Jungle-Book.txt",
-          "bytes": 374077,
-          "sha256": "9da4c9bcf9f1ee695d8b4612ce82126d2e8498c40c65feab58ccc6dcfc26a6f6"
+          "bytes": 347632,
+          "sha256": "abf65f5957d25cec3c1055c14124d36dd9100e27da246db95e28b17b0cb06a67"
         },
         "pdf": {
           "path": "books/pdf/Rudyard-Kipling-The-Second-Jungle-Book.pdf",
@@ -699,8 +699,8 @@
       "formats": {
         "txt": {
           "path": "books/txt/Sun-Tzu-The-Art-of-War.txt",
-          "bytes": 343688,
-          "sha256": "7d97b653a5e458d3023c8da65efc0805eeff62c20937a55b92d6dc6bff705b4e"
+          "bytes": 315685,
+          "sha256": "56f909807033c4cee3afd0889ff0f81d1ec9dcdc36f74d988c64f6b4774d379e"
         }
       }
     },
